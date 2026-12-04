@@ -3,7 +3,7 @@ import sys
 import tkinter as tk
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-for folder in ["task 1", "task 2", "task 3", "task 4", "task 5", "task 6"]:
+for folder in ["task 1", "task 2", "task 3", "task 4", "task 5", "task 6", "task 7"]:
     sys.path.append(os.path.join(BASE, folder))
 
 import task1
@@ -12,6 +12,7 @@ import task3
 import task4
 import task5
 import task6
+import task7
 
 
 def run(folder, function):
@@ -61,6 +62,7 @@ button(time, "Delay or Advance", "task 4", task4.delay_or_advance)
 button(time, "Folding", "task 4", task4.folding)
 button(time, "Delay or Advance Folded", "task 4", task4.shift_folded)
 button(time, "Remove DC", "task 4", task4.remove_dc)
+button(time, "FIR Filter", "task 7", task7.fir_filter)
 
 convolution = section(middle, "Convolution")
 button(convolution, "Convolve Two Signals", "task 5", task5.convolution)
